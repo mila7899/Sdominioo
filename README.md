@@ -1,0 +1,2 @@
+# Sdominioo
+Scrip termux
